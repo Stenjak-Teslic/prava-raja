@@ -1,5 +1,325 @@
 [
   {
+    "naslov": "Naučnici i pravnici traže da Antarktik dobije vlastita prava i zastupnike pred sudovima",
+    "opis": "Međunarodna inicijativa naučnika, pravnika i ekoloških aktivista nastoji osigurati pravno priznanje Antarktika radi zaštite njegovog okoliša.",
+    "link": "https://www.klix.ba/scitech/nauka/naucnici-i-pravnici-traze-da-antarktik-dobije-vlastita-prava-i-zastupnike-pred-sudovima/261229244",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329579+00:00"
+  },
+  {
+    "naslov": "U Kozarskoj Dubici otvoreno klizalište: Već u prvim satima privuklo veliki broj građana",
+    "opis": "U Kozarskoj Dubici večeras je svečano otvoreno klizalište, koje je već u prvim satima privuklo veliki broj Dubičana.",
+    "link": "https://www.klix.ba/lifestyle/putovanja/u-kozarskoj-dubici-otvoreno-klizaliste-vec-u-prvim-satima-privuklo-veliki-broj-gradana/261229297",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329610+00:00"
+  },
+  {
+    "naslov": "Skupština Grada Zvornika usvojila budžet za 2027. godinu od 69,5 miliona KM",
+    "opis": "Skupština Grada Zvornika usvojila je danas budžet grada za 2027. godinu u iznosu od 69.493.000 KM.",
+    "link": "https://www.klix.ba/vijesti/bih/skupstina-grada-zvornika-usvojila-budzet-za-2027-godinu-od-695-miliona-km/261229218",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329626+00:00"
+  },
+  {
+    "naslov": "Opština Rogatica najavila novi program podrške mladim bračnim parovima za 2027. godinu",
+    "opis": "Opština Rogatica najavila je da će u 2027. godini pokrenuti program \"Prvi porodični dom\", namijenjen mladim bračnim parovima pri rješavanju stambenog pitanja.",
+    "link": "https://www.klix.ba/vijesti/bih/opstina-rogatica-najavila-novi-program-podrske-mladim-bracnim-parovima-za-2027-godinu/261229270",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329651+00:00"
+  },
+  {
+    "naslov": "Studentski pokret traži ukidanje BIA-e u roku od godinu dana i otvaranje svih dosjea",
+    "opis": "Studentski pokret, čija je lista u oktobru pobijedila na parlamentarnim izborima u Srbiji, predložio je danas rasformiranje Bezbjednosno-informativne agencije (BIA) i postepeno otvaranje dosjea. Smatra da društvo ima pravo znati i šta kriju dokumenti o ratovima devedesetih.",
+    "link": "https://www.klix.ba/vijesti/regija/studentski-pokret-trazi-ukidanje-bia-e-u-roku-od-godinu-dana-i-otvaranje-svih-dosjea/261229288",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329673+00:00"
+  },
+  {
+    "naslov": "Memorijalni centar Sarajevo širi projekt 'Heroji' na Srednjobosanski kanton",
+    "opis": "Memorijalni centar Sarajevo proširuje projekt 'Heroji' na područje Srednjobosanskog kantona, nakon što je prva faza realizirana u više dijelova BiH.",
+    "link": "https://www.klix.ba/vijesti/bih/memorijalni-centar-sarajevo-siri-projekt-heroji-na-srednjobosanski-kanton/261229292",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329697+00:00"
+  },
+  {
+    "naslov": "Zrak u Banjoj Luci izuzetno zagađen: Upozorenja o štetnim česticama postala su svakodnevna",
+    "opis": "Banja Luka se i ove zime suočava sa ozbiljnim zagađenjem zraka, a upozorenja o visokim koncentracijama štetnih čestica postala su gotovo svakodnevna.",
+    "link": "https://www.klix.ba/vijesti/bih/zrak-u-banjoj-luci-izuzetno-zagaden-upozorenja-o-stetnim-cesticama-postala-su-svakodnevna/261229294",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329714+00:00"
+  },
+  {
+    "naslov": "Orbanov Fidesz se ne miri s gubitkom vlasti, traži od Evropske komisije objašnjenje zbog navodnog miješanja u izbore",
+    "opis": "Zastupnici Evropskog parlamenta iz mađarskih stranaka Fidesz i KDNP zatražili su pojašnjenje od Evropske komisije zbog navodnog miješanja u izbore u Mađarskoj.",
+    "link": "https://www.klix.ba/vijesti/svijet/orbanov-fidesz-se-ne-miri-s-gubitkom-vlasti-trazi-od-evropske-komisije-objasnjenje-zbog-navodnog-mijesanja-u-izbore/261229264",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329731+00:00"
+  },
+  {
+    "naslov": "Vlada Kantona 10 odobrila gotovo 400.000 KM za katastar nekretnina u Livnu i Drvaru",
+    "opis": "Vlada Kantona 10 danas je u Livnu odobrila realizaciju projekta vrijednog gotovo 400.000 KM za prvu fazu uspostave katastra nekretnina u Livnu i Drvaru.",
+    "link": "https://www.klix.ba/vijesti/bih/vlada-kantona-10-odobrila-gotovo-400000-km-za-katastar-nekretnina-u-livnu-i-drvaru/261229211",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329747+00:00"
+  },
+  {
+    "naslov": "Zalihe plina u EU pale ispod 55 posto uoči zabrane uvoza ruskog LNG-a",
+    "opis": "Popunjenost skladišta prirodnog plina u Evropskoj uniji pala je ispod 55 posto, nekoliko dana prije stupanja na snagu potpune zabrane uvoza ruskog LNG-a.",
+    "link": "https://www.klix.ba/biznis/ekonomija/zalihe-plina-u-eu-pale-ispod-55-posto-uoci-zabrane-uvoza-ruskog-lng-a/261229231",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329763+00:00"
+  },
+  {
+    "naslov": "Snažne oluje prijete Kaliforniji ogromnim količinama kiše i snijega",
+    "opis": "Niz snažnih oluja približio se Kaliforniji u utorak, dok se istočna obala SAD-a oporavljala od nevremena koje je izazvalo prekide struje, poplave i zastoje.",
+    "link": "https://www.klix.ba/vijesti/svijet/snazne-oluje-prijete-kaliforniji-ogromnim-kolicinama-kise-i-snijega/261229279",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329778+00:00"
+  },
+  {
+    "naslov": "Između novogodišnjih svjetala i starih briga: Burna 2026. je iza Goražda, kakva nas godina čeka?",
+    "opis": "U gradu na Drini spremaju se za najluđu noć u kojoj će Goraždane i goste u 2027. godinu na platou Gradske dvorane uvesti regionalna zvijezda Milica Pavlović. Građani se nadaju da će praznična euforija barem nakratko potisnuti teške slike koje su obilježile protekle mjesece.",
+    "link": "https://www.klix.ba/vijesti/bih/izmedu-novogodisnjih-svjetala-i-starih-briga-burna-2026-je-iza-gorazda-kakva-nas-godina-ceka/261229278",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329802+00:00"
+  },
+  {
+    "naslov": "Stanovnici Havane u strahu nakon američkog udara na brodogradilište",
+    "opis": "Stanovnici naselja Casablanca u Havani proveli su besanu noć nakon što je američka vojska napala obližnje mornaričko brodogradilište.",
+    "link": "https://www.klix.ba/vijesti/svijet/stanovnici-havane-u-strahu-nakon-americkog-udara-na-brodogradiliste/261229317",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329817+00:00"
+  },
+  {
+    "naslov": "Dalmatinski duh u hladnoj decembarskoj noći: Neno Belan hitovima zagrijao publiku u Sarajevu",
+    "opis": "Neno Belan nastupio je večeras na Trgu Prve brigade policije u Sarajevu, prekoputa Vijećnice. Bio je to drugi od pet besplatnih koncerata koje oko Nove godine organizuje Turistička zajednica Kantona Sarajevo.",
+    "link": "https://www.klix.ba/magazin/muzika/dalmatinski-duh-u-hladnoj-decembarskoj-noci-neno-belan-hitovima-zagrijao-publiku-u-sarajevu/261229309",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329834+00:00"
+  },
+  {
+    "naslov": "Novogodišnje odluke lakše ćete ispuniti ako ih drugačije formulišete, pokazalo istraživanje",
+    "opis": "Ljudi koji su za Novu godinu odlučili uvesti novu naviku bili su uspješniji od onih koji su nešto željeli izbaciti, pokazalo je istraživanje provedeno u Švedskoj na više od 1.000 osoba. Mršavljenje je bilo glavni cilj za petinu učesnika.",
+    "link": "https://www.klix.ba/lifestyle/fitness/novogodisnje-odluke-lakse-cete-ispuniti-ako-ih-drugacije-formulisete-pokazalo-istrazivanje/261229324",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329854+00:00"
+  },
+  {
+    "naslov": "Nihad Uk posjetio NUB BiH i poručio da treba trajno riješiti status institucija kulture",
+    "opis": "Premijer Kantona Sarajevo Nihad Uk danas je, na poziv direktorice Adise Žero, posjetio Nacionalnu i univerzitetsku biblioteku Bosne i Hercegovine.",
+    "link": "https://www.klix.ba/vijesti/bih/nihad-uk-posjetio-nub-bih-i-porucio-da-treba-trajno-rijesiti-status-institucija-kulture/261229293",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329870+00:00"
+  },
+  {
+    "naslov": "Džanan Musa se u Madrid vratio velikom pobjedom, Dubai održao lekciju Realu",
+    "opis": "Košarkaši Dubaija pobijedili su Real u Madridu sa 102:88 u 20. kolu Eurolige. Džanan Musa je u prvom nastupu u dvorani bivšeg kluba otkako ga je napustio ubacio sedam poena, uz četiri skoka i četiri asistencije.",
+    "link": "https://www.klix.ba/sport/kosarka/dzanan-musa-se-u-madrid-vratio-velikom-pobjedom-dubai-odrzao-lekciju-realu/261229325",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329888+00:00"
+  },
+  {
+    "naslov": "Novi kurs Izraela nakon Netanyahua: Šef sigurnosti kod Vancea, fokus na nuklearnom programu Irana",
+    "opis": "Predsjedavajući izraelskog Vijeća za nacionalnu sigurnost Nitzan Alon trebao bi se danas sastati s američkim potpredsjednikom JD Vanceom. Teme su saradnja dvije zemlje u vezi s Iranom i druga regionalna pitanja, objavio je Times of Israel.",
+    "link": "https://www.klix.ba/vijesti/svijet/novi-kurs-izraela-nakon-netanyahua-sef-sigurnosti-kod-vancea-fokus-na-nuklearnom-programu-irana/261229266",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329907+00:00"
+  },
+  {
+    "naslov": "Jim Carrey prodao imanje na Havajima za 30 miliona dolara, kupac na njega čekao gotovo 10 godina",
+    "opis": "Glumac Jim Carrey prodao je imanje uz okean na havajskom ostrvu Maui za 30 miliona dolara, pet miliona manje nego što je tražio u septembru. Kupio ga je 2016. godine za 16,5 miliona dolara.",
+    "link": "https://www.klix.ba/magazin/showbiz/jim-carrey-prodao-imanje-na-havajima-za-30-miliona-dolara-kupac-na-njega-cekao-gotovo-10-godina/261229323",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329927+00:00"
+  },
+  {
+    "naslov": "Nastavnici Saudini Kopić iz Olova potrebno 44.005 KM za liječenje u Turskoj",
+    "opis": "Udruženje Pomozi.ba pokrenulo je apel za 38-godišnju Saudinu, koja godinama živi sa iscrpljujućim bolovima. Pozivom na broj 17042 donirate 2 KM.",
+    "link": "https://www.klix.ba/vijesti/humanitarne-akcije/nastavnici-saudini-kopic-iz-olova-potrebno-44005-km-za-lijecenje-u-turskoj/261229322",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:15.329941+00:00"
+  },
+  {
+    "naslov": "\"Pričaj mi o ljubavi\": Đavoli i hit koji nas vraća u zlatne osamdesete",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/radio/aktuelno/pricaj-mi-o-ljubavi-djavoli-hit-80ih/666800",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331593+00:00"
+  },
+  {
+    "naslov": "Ova muzička mozgalica namučila je mnoge: Možete li za 10 sekundi pronaći notu koja se razlikuje?",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/magazin/zanimljivosti/muzicka-mozgalica-pronadite-drugaciju-notu/666828",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331618+00:00"
+  },
+  {
+    "naslov": "Hakeri upali u sistem poznate hrvatske banke: Kompromitovani lični podaci klijenata",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/regija/hakeri-upali-u-sistem-hrvatske-banke-kompromitovani-podaci/666829",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331629+00:00"
+  },
+  {
+    "naslov": "Teška nesreća kod Prijedora: Pet osoba povrijeđeno u sudaru dva automobila, među njima troje djece",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/crna-hronika/teska-nesreca-kod-prijedora-pet-osoba-povrijedeno/666826",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331640+00:00"
+  },
+  {
+    "naslov": "Čokoladna smoothie zdjela: Proteinski doručak s tajnim sastojkom za savršenu teksturu",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/magazin/recepti/cokoladna-smoothie-zdjela-proteinski-dorucak-s-tajnim-sastojkom/666827",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331651+00:00"
+  },
+  {
+    "naslov": "Tri horoskopska znaka koja će u 2027. konačno okrenuti novu životnu stranicu",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/magazin/zanimljivosti/tri-horoskopska-znaka-2027-nova-zivotna-stranica/666788",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331661+00:00"
+  },
+  {
+    "naslov": "Hitna sjednica UN-a: Washington opravdava napade na Kubu, otkrili kakvu su prijetnju pripremali",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/svijet/hitna-sjednica-un-washington-opravdava-napade-na-kubu/666825",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331672+00:00"
+  },
+  {
+    "naslov": "Omer Hujdur (NiP) upozorio na Dodikove zahtjeve: Centralna banka nije bankomat za političke dogovore",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/hujdur-upozorio-na-dodikove-zahtjeve-centralna-banka/666823",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331683+00:00"
+  },
+  {
+    "naslov": "Ljudi masovno napuštaju kina zbog novog horora: \"Nikada nisam vidio nešto ovako odvratno\"",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/magazin/muzikafilmlektira/ljudi-napustaju-kina-zbog-horora-werwulf/666824",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331696+00:00"
+  },
+  {
+    "naslov": "Naša stranka: SDA pristaje na Dodikov plan povlačenja deviznih rezervi CB BiH, to je udar na državu",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/nasa-stranka-sda-pristaje-na-dodikov-plan-povlacenja-reservi/666821",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331706+00:00"
+  },
+  {
+    "naslov": "Čarobno Blidinje i Čvrsnica: Fotografije Borisa Trogrančića otkrivaju nestvarnu ljepotu Hercegovine",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/multimedia/foto/carobno-blidinje-i-cvrsnica-fotografije-borisa-trogran-cica/666820",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331716+00:00"
+  },
+  {
+    "naslov": "Jači zemljotres pogodio BiH: Podrhtavanje se osjetilo u Mostaru, Stocu i okolnim mjestima",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/jaczi-zemljotres-pogodio-bih-mostar-stolac-okolna-mjesta/666819",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331726+00:00"
+  },
+  {
+    "naslov": "Emir Efendić (SBiH) upozorava na masovna zapošljavanja u Sarajevu: \"Tražimo hitnu blokadu\"",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/lokalne-teme/emir-efendic-upozorava-zaposenja-u-sarajevu-hitna-blokada/666818",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331738+00:00"
+  },
+  {
+    "naslov": "Gaming industrija u 2026: Rekordi, GTA VI, milijarde dolara i hiljade otkaza",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/magazin/tech/gaming-industrija-u-2026-rekordi-i-otkazi/666764",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331747+00:00"
+  },
+  {
+    "naslov": "Gdje se nalazi 20 milijardi KM Centralne banke BiH i zašto ih političari ne mogu trošiti?",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/biznis/ekonomija/milijarde-centralne-banke-bih-politiske-ideje/666815",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331758+00:00"
+  },
+  {
+    "naslov": "Velikani bh. sporta dobili zasluženo priznanje: Hase i još tri legende među besmrtnicima",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/sport/nogomet/velikani-bh-sporta-u-kuci-slavnih-hase-i-legende/666814",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331768+00:00"
+  },
+  {
+    "naslov": "Europa se priprema za najgori scenarij: Građanima poručeno da naprave zalihe za 72 sata",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/svijet/europa-priprema-zalihe-72-sata-vanredne-situacije/666813",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331778+00:00"
+  },
+  {
+    "naslov": "Studenti u Srbiji traže ukidanje BIA-e: Smjena vrha službe već na prvoj sjednici nove vlade",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/regija/studenti-u-srbiji-traze-ukidanje-bia-e/666811",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331787+00:00"
+  },
+  {
+    "naslov": "UIO BiH donijela važnu odluku o dizelu: Poznato ko neće plaćati putarinu u 2027. godini",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/odluka-uio-bih-o-oslobadjanju-putarine-2027/666812",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331797+00:00"
+  },
+  {
+    "naslov": "Premijer Uk posjetio NUB BiH nakon pljačke: \"Trajno riješiti status sedam institucija kulture\"",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/lokalne-teme/premijer-uk-posjetio-nub-bih-nakon-pljacke/666810",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2026-12-29T23:16:17.331809+00:00"
+  },
+  {
     "naslov": "Modrice bez udarca: Pet mogućih razloga i kada se javiti ljekaru",
     "opis": "Modrica za koju ne znate kako je nastala obično nije razlog za brigu. Ako se pojavljuju često, velike su ili ih primijetite na leđima, stomaku ili licu, treba potražiti uzrok.",
     "link": "https://www.klix.ba/lifestyle/zdravlje/modrice-bez-udarca-pet-mogucih-razloga-i-kada-se-javiti-ljekaru/261229247",
@@ -158,325 +478,5 @@
     "izvor": "Klix.ba",
     "kategorija": "BiH",
     "datum": "2026-12-29T17:00:28.146143+00:00"
-  },
-  {
-    "naslov": "Lovci na oluje izdali upozorenje za dijelove BiH: Stižu snažni udari vjetra, puhat će i do 75 km/h",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/lovci-na-oluje-upozorenje-jak-vjetar-bih/666786",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481492+00:00"
-  },
-  {
-    "naslov": "Hakeri udarili na Google: Ukraden kod dva Gemini AI modela",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/magazin/tech/hakeri-udarili-na-google-ukraden-kod-gemini-ai-modela/666785",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481517+00:00"
-  },
-  {
-    "naslov": "Policija blokirala prilaz: Pogledajte kako izgleda hacijenda uhapšenog Nedeljka Eleka",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/crna-hronika/policija-blokirala-prilaz-hacijenda-uhapsenog-nedeljka-eleka/666784",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481530+00:00"
-  },
-  {
-    "naslov": "Izetbegović o CB BiH: \"Ne vjerujemo svojim bankama, zašto rezerve ne mogu biti u BiH?\"",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/izetbegovic-o-centralnoj-banci-bih-nemamo-povjerenja-u-banke/666783",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481551+00:00"
-  },
-  {
-    "naslov": "Švedski krimi hit se vratio na Netflix: Čeka vas šest novih epizoda i mnoštvo misterija",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/magazin/muzikafilmlektira/vratila-se-druga-sezona-the-are-murders-na-netflixu/666782",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481564+00:00"
-  },
-  {
-    "naslov": "Putin čestitao pobjedu Radomiru Saičiću na izborima za predsjednika Srbije",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/regija/putin-cestitao-pobjedu-radomiru-saicicu-na-izborima/666781",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481576+00:00"
-  },
-  {
-    "naslov": "Pokrenuta istraga protiv Zvicera i još sedam osoba zbog teških ubistava u Španiji",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/regija/istraga-protiv-zvicera-i-osam-osoba-zbog-ubistava-u-spaniji/666779",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481588+00:00"
-  },
-  {
-    "naslov": "Papa Lav XIV dobio neobičan poklon: Šestomjesečni psić Max postao dio papinskog domaćinstva",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/svijet/papa-lav-xiv-dobio-poklon-pesica-max/666778",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481599+00:00"
-  },
-  {
-    "naslov": "Benjamina Karić potvrdila: Novo Sarajevo u 2027. godini s budžetom od čak 76,83 miliona KM",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/lokalne-teme/novo-sarajevo-budzet-2027-miliona-km/666780",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481611+00:00"
-  },
-  {
-    "naslov": "Hiljade ljudi se oprostilo od Adija Mujičića: Posljednje zbogom bivšem košarkašu i profesoru",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/hiljade-ljudi-se-oprostilo-od-adija-mujicica/666777",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481623+00:00"
-  },
-  {
-    "naslov": "Nedeljko Elek doveden u SIPA-u: Osumnjičen za pranje novca, prevaru i organizovani kriminal",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/nedeljko-elek-doveden-u-sipa-u-osumnjicen-za-pranje-novca/666776",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481638+00:00"
-  },
-  {
-    "naslov": "Igor Dodik dobio ulicu u Banjoj Luci: \"Pamtimo one koji su gasili vozove\"",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/igor-dodik-otvorena-ulica-banja-luka/666775",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481653+00:00"
-  },
-  {
-    "naslov": "Corinna Schumacher otkrila ono što javnost rijetko čuje: \"Michael je drugačiji, ali je ovdje\"",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/sport/auto-moto-sport/corinna-schumacher-otkrila-michael-drugaciji-ali-ovdje/666774",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481668+00:00"
-  },
-  {
-    "naslov": "Hitna sjednica Vijeća sigurnosti UN-a zbog američkog napada na Kubu: Trumpu stižu ozbiljne kritike",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/svijet/hitna-sjednica-vijeca-sigurnosti-un-zbog-americkog-napada-na-kubu/666773",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481680+00:00"
-  },
-  {
-    "naslov": "Velika promjena vremena na vidiku: Januar donosi pravu zimu, poznati meteorolog najavio snijeg",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/regija/velika-promjena-vremena-januar-donosi-snijeg/666772",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481691+00:00"
-  },
-  {
-    "naslov": "Nebojša Vukanović žestoko o Mandićevom potezu: \"Dao sam mu hljeb u ruke, a ovako vraća\"",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/nebojsa-vukanovic-o-igor-mandicu-nezavisni-odbornik/666771",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481705+00:00"
-  },
-  {
-    "naslov": "Igor Mandić nije napustio Vukanovićevu listu: Tvrdi da je izbačen iz Liste za pravdu i red",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/igor-mandic-napustio-nebojsu-vukanovica-nezavisni-odbornik/666769",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481717+00:00"
-  },
-  {
-    "naslov": "Prijavljivali su nasilje, država ih nije spasila: Ovo su zločini koji su obilježili 2026.",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/metromahala/teme/crna-hronika-2026-ubistva-femicidi-i-tragedije/666718",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481728+00:00"
-  },
-  {
-    "naslov": "Oprez u Austriji: Nova zamka za prebrze vozače, kočenje pred kamerom više ne pomaže",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/auto-moto/auto-moto-zanimljivosti/oprez-u-austriji-nova-zamka-za-prebrze-vozace/666768",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481740+00:00"
-  },
-  {
-    "naslov": "\"Kako plače ovaj lav\": Zdravko Čolić obradovao publiku novom pjesmom",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/magazin/showbiz/kako-place-ovaj-lav-zdravko-colic-nova-pjesma/666770",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T17:00:28.481753+00:00"
-  },
-  {
-    "naslov": "Trinaest godina od nesreće Michaela Schumachera: Njegovo stanje i dalje tajna",
-    "opis": "Na današnji dan 2013. godine Michael Schumacher teško je povrijedio glavu na skijanju u francuskom Meribelu. Sedmerostruki prvak Formule 1 od tada se nije pojavio u javnosti, a porodica ne otkriva kako je.",
-    "link": "https://www.klix.ba/sport/formula1/trinaest-godina-od-nesrece-michaela-schumachera-njegovo-stanje-i-dalje-tajna/261229017",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951510+00:00"
-  },
-  {
-    "naslov": "U Vogošći moguć prekid grijanja: BAGS Energotehnika ponovo nema dovoljno mazuta",
-    "opis": "Preduzeće BAGS Energotehnika obavijestilo je korisnike u Vogošći da od ranih jutarnjih sati 29. decembra može doći do problema u grijanju, pa i do prekida isporuke. Kao razlog navode nedostatak mazuta.",
-    "link": "https://www.klix.ba/vijesti/bih/u-vogosci-moguc-prekid-grijanja-bags-energotehnika-ponovo-nema-dovoljno-mazuta/261229016",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951541+00:00"
-  },
-  {
-    "naslov": "Metro u New Yorku gubi 350 miliona dolara godišnje zbog neplaćenih karata",
-    "opis": "Američki ministar saobraćaja Sean Duffy tvrdi da njujorški metro zbog putnika koji ne plaćaju kartu godišnje ostaje bez 350 miliona dolara. Od vlasti traži strože kazne i da prihvate ponudu Donalda Trumpa da u metro pošalje Nacionalnu gardu.",
-    "link": "https://www.klix.ba/biznis/ekonomija/metro-u-new-yorku-gubi-350-miliona-dolara-godisnje-zbog-neplacenih-karata/261229010",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951569+00:00"
-  },
-  {
-    "naslov": "Jokićeva 32 poena nisu bila dovoljna Denveru protiv Minnesote, Garza skroman u 12. uzastopnoj pobjedi Bostona",
-    "opis": "Tokom noći u NBA ligi su odigrane četiri utakmice u kojima su u samo jednoj gosti slavili.",
-    "link": "https://www.klix.ba/sport/kosarka/jokiceva-32-poena-nisu-bila-dovoljna-denveru-protiv-minnesote-garza-skroman-u-12-uzastopnoj-pobjedi-bostona/261229008",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951581+00:00"
-  },
-  {
-    "naslov": "DeMar DeRozan više nije igrač Denvera, epizoda u Nuggetsima trajala tek 26 utakmica",
-    "opis": "Denver Nuggetsi otpustili su DeMara DeRozana, pet dana nakon što je protiv Los Angeles Lakersa odigrao samo šest minuta i više se nije vratio na teren. Šesnaesti strijelac u historiji NBA lige u klubu je ostao tek dio sezone.",
-    "link": "https://www.klix.ba/sport/kosarka/demar-derozan-vise-nije-igrac-denvera-epizoda-u-nuggetsima-trajala-tek-26-utakmica/261229013",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951597+00:00"
-  },
-  {
-    "naslov": "Macaulay Culkin i Catherine O'Hara godinama nisu bili u kontaktu: Bio sam joj dužan, učinila mi je uslugu",
-    "opis": "Glumac Macaulay Culkin otkrio je da su on i Catherine O'Hara, koja mu je glumila majku u filmu \"Sam u kući\", nakon snimanja izgubili kontakt. Ponovo su se zbližili tek 2023. godine, a O'Hara je preminula u januaru. Imala je 71 godinu.",
-    "link": "https://www.klix.ba/magazin/showbiz/macaulay-culkin-i-catherine-ohara-godinama-nisu-bili-u-kontaktu-bio-sam-joj-duzan-ucinila-mi-je-uslugu/261229012",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951628+00:00"
-  },
-  {
-    "naslov": "Stephen Curry ima nagnječenje kosti koljena, ne igra protiv Phoenixa",
-    "opis": "Stephen Curry ima nagnječenje kosti desnog koljena, a Golden State Warriorsi saopćili su da će se njegov status pratiti iz dana u dan.",
-    "link": "https://www.klix.ba/sport/kosarka/stephen-curry-ima-nagnjecenje-kosti-koljena-ne-igra-protiv-phoenixa/261229011",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951640+00:00"
-  },
-  {
-    "naslov": "Slovačka jedina nije stala iza saopćenja EU u kojem se ne osuđuje američki napad na Kubu",
-    "opis": "Zabrinutost zbog vojne akcije protiv Kube izrazilo je 26 članica Evropske unije, koje od svih strana traže maksimalnu suzdržanost i poštivanje međunarodnog prava. Saopćenje visoke predstavnice Evropske unije Kaje Kallas nije podržala jedino Slovačka.",
-    "link": "https://www.klix.ba/vijesti/svijet/slovacka-jedina-nije-stala-iza-saopcenja-eu-u-kojem-se-ne-osuduje-americki-napad-na-kubu/261229006",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951655+00:00"
-  },
-  {
-    "naslov": "Pjanić izdvojio igrača koji ga posebno oduševljava, govorio i o borbi za titulu u Italiji",
-    "opis": "Miralem Pjanić je u Dubaiju, tokom Globe Soccer Awardsa, za La Gazzettu dello Sport govorio o stanju u Seriji A i svojim bivšim klubovima.",
-    "link": "https://www.klix.ba/sport/nogomet/pjanic-izdvojio-igraca-koji-ga-posebno-odusevljava-govorio-i-o-borbi-za-titulu-u-italiji/261229007",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951667+00:00"
-  },
-  {
-    "naslov": "Tajna studija otkriva koliko su američke zračne snage bile nespremne za rat s Iranom: Potrebno 10 godina za obnovu",
-    "opis": "Američke zračne snage ušle su u rat s Iranom bez dovoljno ljudi za planiranje i odabir ciljeva, a municiju su trošile dvostruko brže od prognoza, navodi se u tajnoj studiji do koje je došao The New York Times. Obnova zaliha za mogući rat s Kinom trajala bi pet do deset godina.",
-    "link": "https://www.klix.ba/vijesti/svijet/tajna-studija-otkriva-koliko-su-americke-zracne-snage-bile-nespremne-za-rat-s-iranom-potrebno-10-godina-za-obnovu/261228279",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951685+00:00"
-  },
-  {
-    "naslov": "\"Dalje ruke od Kube\": Talas protesta od Los Angelesa do Atine, hiljade ljudi na ulicama protiv udara na Havanu",
-    "opis": "Demonstranti su u ponedjeljak izašli na ulice više američkih gradova od Los Angelesa i New Yorka do Washingtona i Miamija u znak protesta zbog američkog napada na Kubu. Hiljade ljudi protestovale su i u Evropi, a skupovi su održani i u Latinskoj Americi.",
-    "link": "https://www.klix.ba/vijesti/svijet/dalje-ruke-od-kube-talas-protesta-od-los-angelesa-do-atine-hiljade-ljudi-na-ulicama-protiv-udara-na-havanu/261229004",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951703+00:00"
-  },
-  {
-    "naslov": "Južna Koreja prvi put u sedam decenija nije poslala nijedno dijete u inostranstvo na usvajanje",
-    "opis": "Južna Koreja bi 2026. trebala završiti bez ijednog djeteta poslanog u inostranstvo na usvajanje, saopćili su vladini zvaničnici u Seulu.",
-    "link": "https://www.klix.ba/vijesti/svijet/juzna-koreja-prvi-put-u-sedam-decenija-nije-poslala-nijedno-dijete-u-inostranstvo-na-usvajanje/261229001",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951715+00:00"
-  },
-  {
-    "naslov": "Oglasila se kćerka Fidela Castra nakon američkog udara: Diktaturama je potreban pritisak izvana da bi pale",
-    "opis": "Alina Fernandez, kćerka Fidela Castra koja živi u egzilu na Floridi, pozvala je članove svoje porodice u kubanskom režimu da se suoče sa stanjem u zemlji. Poruku im je uputila nakon američkog vojnog udara na Kubu.",
-    "link": "https://www.klix.ba/vijesti/svijet/oglasila-se-kcerka-fidela-castra-nakon-americkog-udara-diktaturama-je-potreban-pritisak-izvana-da-bi-pale/261229005",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951729+00:00"
-  },
-  {
-    "naslov": "Šta je \"Donroeova doktrina\": Trump principom iz 19. vijeka pravda napad na Kubu i druge zemlje",
-    "opis": "Američki predsjednik Donald Trump naredio je u ponedjeljak zračne udare na brodogradilište mornarice u Havani, nastavljajući agresivniji pristup Sjedinjenih Američkih Država prema Latinskoj Americi.",
-    "link": "https://www.klix.ba/vijesti/svijet/sta-je-donroeova-doktrina-trump-principom-iz-19-vijeka-pravda-napad-na-kubu-i-druge-zemlje/261229003",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951746+00:00"
-  },
-  {
-    "naslov": "Suprotno tvrdnjama Trumpa: Senator Coons kaže da mu je Rubio pisao u 2 ujutru, neće biti dodatnih napada na Kubu",
-    "opis": "Američki državni sekretar Marco Rubio poslao je oko 2 sata ujutru po vremenu u Washingtonu (8 sati po našem) poruku senatoru Chrisu Coonsu da vojska SAD-a izvodi udare na Kubu. Coons kaže da ga je Rubio potom uvjeravao da trenutno nema planova za nove napade.",
-    "link": "https://www.klix.ba/vijesti/svijet/suprotno-tvrdnjama-trumpa-senator-coons-kaze-da-mu-je-rubio-pisao-u-2-ujutru-nece-biti-dodatnih-napada-na-kubu/261228253",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951762+00:00"
-  },
-  {
-    "naslov": "Dramatično upozorenje Zelenskog: Rusija pred Novu godinu sprema napad s oko 70 raketa",
-    "opis": "Ukrajinski predsjednik Volodimir Zelenski upozorio je da Rusija priprema novi masovni napad na Ukrajinu s oko 70 raketa, neposredno pred novogodišnje primirje. Mete su, prema njegovim riječima, energetska postrojenja, kritična infrastruktura i vodovod.",
-    "link": "https://www.klix.ba/vijesti/svijet/dramaticno-upozorenje-zelenskog-rusija-pred-novu-godinu-sprema-napad-s-oko-70-raketa/261228296",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951776+00:00"
-  },
-  {
-    "naslov": "Trump napao Kubu zbog \"vrlo moćnog oružja\", analitičari tvrde: To su uglavnom izviđački dronovi",
-    "opis": "Dronovi s fotografija kojima je Donald Trump pravdao napad na Kubu uglavnom služe za izviđanje i vjerovatno nisu neposredna prijetnja SAD-u, ocijenili su analitičari za New York Times. Jedan od njih procjenjuje im domet na oko 100 kilometara, a Florida je udaljena oko 145.",
-    "link": "https://www.klix.ba/vijesti/svijet/trump-napao-kubu-zbog-vrlo-mocnog-oruzja-analiticari-tvrde-to-su-uglavnom-izvidacki-dronovi/261228288",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951791+00:00"
-  },
-  {
-    "naslov": "Hladan tuš iz Tel Aviva: Lapidova nova pravila ostavljaju Dodika pred zatvorenim vratima",
-    "opis": "Novi izraelski ministar vanjskih poslova Yair Lapid naložio je diplomatama da javne kontakte održavaju samo s izabranim vladama, zvaničnicima i liderima opozicije. Milorad Dodik, koji je formalno samo predsjednik SNSD-a, teško se uklapa u ijednu od tih grupa.",
-    "link": "https://www.klix.ba/vijesti/bih/hladan-tus-iz-tel-aviva-lapidova-nova-pravila-ostavljaju-dodika-pred-zatvorenim-vratima/261228304",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951807+00:00"
-  },
-  {
-    "naslov": "Žestok odgovor Trumpa nakon što ga je Macron napao zbog Kube: \"Gledaj svoja posla, uskoro si bivši\"",
-    "opis": "Američki predsjednik Donald Trump oštro je odgovorio francuskom kolegi Emmanuelu Macronu, koji je udar na Kubu nazvao kršenjem međunarodnog prava. Poručio je da Francuska s Kubom nema ništa i da Macron treba gledati svoja posla.",
-    "link": "https://www.klix.ba/vijesti/svijet/zestok-odgovor-trumpa-nakon-sto-ga-je-macron-napao-zbog-kube-gledaj-svoja-posla-uskoro-si-bivsi/261228276",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951822+00:00"
-  },
-  {
-    "naslov": "Zelenski se oglasio nakon pobjede Saičića: Novim vlastima u Srbiji nudi jaču saradnju",
-    "opis": "Ukrajinski predsjednik Volodimir Zelenski čestitao je Radomiru Saičiću pobjedu na predsjedničkim izborima u Srbiji i poručio da je Kijev spreman proširiti saradnju s Beogradom.",
-    "link": "https://www.klix.ba/vijesti/regija/zelenski-se-oglasio-nakon-pobjede-saicica-novim-vlastima-u-srbiji-nudi-jacu-saradnju/261228264",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-29T06:33:33.951834+00:00"
   }
 ]

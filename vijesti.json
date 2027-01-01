@@ -1,5 +1,325 @@
 [
   {
+    "naslov": "Baka Janja iz Hercegovine proslavila 106. rođendan: Ima 104 potomka, a porodica će uskoro dobiti još četiri člana",
+    "opis": "Janja Puljić iz Gabela Polja kod Čapljine proslavila je 106. rođendan, a iza nje je velika porodica koja danas broji čak 104 živa potomka. Ipak, tu se broj ne zaustavlja jer bi porodica uskoro mogla postati bogatija za još četiri člana.",
+    "link": "https://www.klix.ba/magazin/zanimljivosti/baka-janja-iz-hercegovine-proslavila-106-rodendan-ima-104-potomka-a-porodica-ce-uskoro-dobiti-jos-cetiri-clana/270101122",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883828+00:00"
+  },
+  {
+    "naslov": "Javnom dočeku Nove godine u Tuzli uz Severinu prisustvovalo 30 hiljada ljudi, događaj protekao bez incidenata",
+    "opis": "Na javnom dočeku Nove godine na Trgu slobode u Tuzli prisustvovalo je 30 hiljada ljudi, zvanični su podaci Turističke zajednice grada. Uz nastup regionalne muzičke zvijezde Severine, veliki broj građana i gostiju uživao je u novogodišnjoj atmosferi, a događaj je protekao bez incidenata.",
+    "link": "https://www.klix.ba/magazin/muzika/javnom-doceku-nove-godine-u-tuzli-uz-severinu-prisustvovalo-30-hiljada-ljudi-dogadaj-protekao-bez-incidenata/270101120",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883862+00:00"
+  },
+  {
+    "naslov": "Alajbegović prvi u ligama petice među mladima po šutevima iz daljine",
+    "opis": "Kerim Alajbegović najčešće šutira izvan šesnaesterca među igračima mlađim od 22 godine u pet najjačih evropskih liga. Krilo Juventusa na listi CIES Football Observatoryja ima prosjek od 1,23 takva šuta na 90 minuta.",
+    "link": "https://www.klix.ba/sport/nogomet/alajbegovic-prvi-u-ligama-petice-medu-mladima-po-sutevima-iz-daljine/270101124",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883879+00:00"
+  },
+  {
+    "naslov": "Otkriveno gdje je Jakirovićev napadač: Dobio slobodan dan pa se nije vratio u Hull",
+    "opis": "Napadač Hull Cityja Robinio Vaz (19), kojeg trener Sergej Jakirović nije vidio od 19. decembra, nalazi se u okolini Pariza. Pred Božić je dobio slobodan dan, otputovao kući i više se nije vratio, piše L'Equipe.",
+    "link": "https://www.klix.ba/sport/nogomet/otkriveno-gdje-je-jakirovicev-napadac-dobio-slobodan-dan-pa-se-nije-vratio-u-hull/270101125",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883902+00:00"
+  },
+  {
+    "naslov": "Plivači iz Opatije s novogodišnjim kapama i bakljama uskočili u more: Vesela atmosfera prvog dana 2027.",
+    "opis": "Plivači s crvenim kapama Djeda Mraza ušli su u Jadransko more u Opatiji i tako obilježili prvi dan 2027. godine, a pojedini su pritom držali upaljene baklje.",
+    "link": "https://www.klix.ba/magazin/zanimljivosti/plivaci-iz-opatije-s-novogodisnjim-kapama-i-bakljama-uskocili-u-more-vesela-atmosfera-prvog-dana-2027/270101111",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883917+00:00"
+  },
+  {
+    "naslov": "Hakeri upali u Hrvatsku Finansijsku agenciju: Preuzeli podatke o korisnicima",
+    "opis": "Hrvatska Financijska agencija (Fina) otkrila je 29. decembra sigurnosni incident na servisu Fina Info.BIZ, tokom kojeg su neovlašteno preuzeti podaci o korisnicima. To je drugi takav slučaj koji je Fina prijavila u decembru.",
+    "link": "https://www.klix.ba/vijesti/regija/hakeri-upali-u-hrvatsku-finansijsku-agenciju-preuzeli-podatke-o-korisnicima/270101123",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883933+00:00"
+  },
+  {
+    "naslov": "Wilfredo Leon odbio 1,5 miliona eura i ostaje u Lublinu",
+    "opis": "Poljski odbojkaš Wilfredo Leon odustao je od prelaska u turski Halkbank, koji mu je nudio 1,5 miliona eura po sezoni i bonuse, pišu poljski mediji. Umjesto toga trebao bi produžiti ugovor s Lublinom.",
+    "link": "https://www.klix.ba/sport/ostali-sportovi/wilfredo-leon-odbio-15-miliona-eura-i-ostaje-u-lublinu/270101119",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883946+00:00"
+  },
+  {
+    "naslov": "Ukrajinski klub u Poljskoj bez podrške navijača, otišao i predsjednik",
+    "opis": "Ukrajinski odbojkaški klub Barkom iz Lavova nije uspio pridobiti publiku u poljskom gradu Jastrzębie-Zdrój, u koji se preselio prije ove sezone. Prvu domaću utakmicu gledalo je 226 ljudi, a krajem decembra otišao je i predsjednik Adam Gorol.",
+    "link": "https://www.klix.ba/sport/ostali-sportovi/ukrajinski-klub-u-poljskoj-bez-podrske-navijaca-otisao-i-predsjednik/270101118",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883961+00:00"
+  },
+  {
+    "naslov": "Nataša Bekvalac i Aleksandra Prijović pjevale u Beogradu za Novu godinu: Zablistale u izdanjima dostojnim Hollywooda",
+    "opis": "Pjevačice Nataša Bekvalac i Aleksandra Prijović novogodišnju noć provele su radno, u Sava Centru u Beogradu. Prije nastupa su se srele i u dobrom raspoloženju pozirale prisutnim fotografima.",
+    "link": "https://www.klix.ba/lifestyle/modailjepota/natasa-bekvalac-i-aleksandra-prijovic-pjevale-u-beogradu-za-novu-godinu-zablistale-u-izdanjima-dostojnim-hollywooda/270101108",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883975+00:00"
+  },
+  {
+    "naslov": "Željko Samardžić nakon javnog dočeka u Mostaru produžio slavlje i pjesmom iznenadio goste jednog kafića",
+    "opis": "Željko Samardžić nastavio je novogodišnje slavlje u Mostaru i nakon nastupa na glavnoj gradskoj pozornici. Pjevač je iznenadio goste jednog kafića na Lenjinovom šetalištu, gdje je uzeo mikrofon i zapjevao nekoliko svojih hitova.",
+    "link": "https://www.klix.ba/magazin/muzika/zeljko-samardzic-nakon-javnog-doceka-u-mostaru-produzio-slavlje-i-pjesmom-iznenadio-goste-jednog-kafica/270101109",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.883990+00:00"
+  },
+  {
+    "naslov": "Raspad Trojke, povratak SDA i učvršćivanje SNSD-a i HDZ-a: Kako je 2026. preslagala vlast u BiH",
+    "opis": "Godinu su obilježili pad vlade u Sarajevu, odlazak visokog predstavnika i izbori sa znatno slabijim odzivom nego 2022. Na njenom kraju SDA, HDZ i SNSD pregovaraju o vlasti, a Trojka, koja je SDA poslala u opoziciju, više ne djeluje kao cjelina.",
+    "link": "https://www.klix.ba/vijesti/bih/raspad-trojke-povratak-sda-i-ucvrscivanje-snsd-a-i-hdz-a-kako-je-2026-preslagala-vlast-u-bih/261230113",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884007+00:00"
+  },
+  {
+    "naslov": "Pejčinović želi igrati za Njemačku, a među uspomene stavio Sarajevo i isključio komentare",
+    "opis": "Napadač Stuttgarta Dženan Pejčinović, koji ima bh. državljanstvo, ali želi igrati za Njemačku, među 11 fotografija kojima se oprostio od 2026. godine uvrstio je Baščaršiju i Vijećnicu. Komentare ispod objave je isključio.",
+    "link": "https://www.klix.ba/sport/nogomet/pejcinovic-zeli-igrati-za-njemacku-a-medu-uspomene-stavio-sarajevo-i-iskljucio-komentare/270101116",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884022+00:00"
+  },
+  {
+    "naslov": "Sneijder o marokanskim igračima: Ne podnose kritiku, shvataju je lično",
+    "opis": "Wesley Sneijder stao je u odbranu Rafaela van der Vaarta, koji tvrdi da Maroko biraju igrači nedovoljno dobri za Nizozemsku. Poručio je da je problem to što se Marokanci osjećaju napadnuto i da ne podnose kritiku.",
+    "link": "https://www.klix.ba/sport/nogomet/sneijder-o-marokanskim-igracima-ne-podnose-kritiku-shvataju-je-licno/270101025",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884035+00:00"
+  },
+  {
+    "naslov": "Anes Krdžalić izabran za najboljeg igrača Tenerifa u decembru",
+    "opis": "Bosanskohercegovački veznjak Anes Krdžalić (22) izabran je za najboljeg igrača Tenerifa u decembru, objavio je španski drugoligaš na Instagramu. Priznanje je stiglo nakon mjeseca u kojem je postigao prvi gol za klub i izborio mjesto u prvom timu.",
+    "link": "https://www.klix.ba/sport/nogomet/anes-krdzalic-izabran-za-najboljeg-igraca-tenerifa-u-decembru/270101104",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884050+00:00"
+  },
+  {
+    "naslov": "Lana Pudar ove sezone četiri puta slavila na 200 jardi delfin",
+    "opis": "Bh. plivačica Lana Pudar u dresu Univerziteta Virginia ove sezone ima četiri pobjede na 200 jardi delfin. Najbrža je bila protiv West Virginije, kada je plivala 1:53,62.",
+    "link": "https://www.klix.ba/sport/plivanje/lana-pudar-ove-sezone-cetiri-puta-slavila-na-200-jardi-delfin/270101115",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884063+00:00"
+  },
+  {
+    "naslov": "Kenijci pobijedili na São Silvestreu, start pomjeren zbog vrućine",
+    "opis": "Kenijci Samwel Mailu i Sheila Chepkirui pobijedili su na 101. izdanju utrke São Silvestre, koja se 31. decembra trči ulicama São Paula. Start je zbog očekivane vrućine pomjeren na rano jutro.",
+    "link": "https://www.klix.ba/sport/atletika/kenijci-pobijedili-na-sao-silvestreu-start-pomjeren-zbog-vrucine/270101114",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884079+00:00"
+  },
+  {
+    "naslov": "Albanka Colturi i Brazilac Braathen vode u Svjetskom skijaškom kupu",
+    "opis": "Skijaši Albanije i Brazila u 2027. godinu ušli su kao vodeći u ukupnom poretku Svjetskog kupa. Lara Colturi ima 123 boda više od Camille Rast, a Lucas Pinheiro Braathen 112 više od Marca Odermatta.",
+    "link": "https://www.klix.ba/sport/skijanje/albanka-colturi-i-brazilac-braathen-vode-u-svjetskom-skijaskom-kupu/270101113",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884092+00:00"
+  },
+  {
+    "naslov": "Formula 1 u 2027. godini: Deset sprintova, kraće utrke i povratak Istanbula",
+    "opis": "Formula 1 u 2027. godini vozit će rekordnih deset sprintova, među njima i prvi u Monaku. Utrke će biti kraće za 15 kilometara, a u kalendar se vraćaju Portugal i Turska.",
+    "link": "https://www.klix.ba/sport/formula1/formula-1-u-2027-godini-deset-sprintova-krace-utrke-i-povratak-istanbula/270101112",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884105+00:00"
+  },
+  {
+    "naslov": "Preminuo Marcin Różalski, bivši prvak KSW-a u teškoj kategoriji",
+    "opis": "Poljski MMA borac i kik-bokser Marcin Różalski preminuo je u 49. godini. Smrt bivšeg prvaka organizacije KSW u teškoj kategoriji potvrdilo je Okružno tužilaštvo u Plocku.",
+    "link": "https://www.klix.ba/sport/borilacki-sportovi/preminuo-marcin-rozalski-bivsi-prvak-ksw-a-u-teskoj-kategoriji/270101107",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884118+00:00"
+  },
+  {
+    "naslov": "Pjanić se javio iz Emirata: Gledat će meč Zmajeva protiv Dalića i najavljuje historijski podvig Ronalda",
+    "opis": "Miralem Pjanić najavio je za list Emarat Al Youm da će 10. januara na stadionu Al Nahyan gledati prijateljski duel Ujedinjenih Arapskih Emirata i BiH. Pohvalio je i domaću selekciju, koju vodi Zlatko Dalić.",
+    "link": "https://www.klix.ba/sport/nogomet/pjanic-se-javio-iz-emirata-gledat-ce-mec-zmajeva-protiv-dalica-i-najavljuje-historijski-podvig-ronalda/270101110",
+    "izvor": "Klix.ba",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:22.884133+00:00"
+  },
+  {
+    "naslov": "Hrvatska finansijska agencija ponovo na meti hakera: Ugroženi lični podaci korisnika",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/regija/hrvatska-agencija-fina-na-meti-hakera-ugrozeni-podaci/667166",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048751+00:00"
+  },
+  {
+    "naslov": "Banjalučanin povrijedio prste petardom: Stanivuković krivi SNSD što nije bilo zabrane pirotehnike",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/banjalucanin-povrijedio-prste-petardom-stanivukovic-krivi-snsd/667165",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048770+00:00"
+  },
+  {
+    "naslov": "Narandžasto upozorenje za BiH: Moguće lokalne poplave, građanima upućen apel",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/narandzasto-upozorenje-za-bih-lokalne-poplave/667164",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048778+00:00"
+  },
+  {
+    "naslov": "Pjanić stiže na utakmicu Zmajeva u Abu Dhabiju: Legendarni veznjak pohvalio Dalića i njegove igrače",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/sport/nogomet/pjanic-stize-na-utakmicu-zmajeva-u-abu-dhabiju/667163",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048786+00:00"
+  },
+  {
+    "naslov": "Pucnjava u novogodišnjoj noći: Napadač mu mecima izrešetao prozor spavaće sobe dok je bio u kući",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/regija/pucnjava-u-novogodisnjoj-noci-u-ivanovom-polju/667161",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048794+00:00"
+  },
+  {
+    "naslov": "Preminuo profesor Edhem Bučuk: Tuzla se oprašta od jednog od najcjenjenijih profesora matematike",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/metromahala/lica/preminuo-profesor-edhem-bucuk-tuzla-oprastanje/667162",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048802+00:00"
+  },
+  {
+    "naslov": "Automobil se zabio u mesaru u Buća Potoku: Uništeni stakleni portali, objekat zatvoren do daljnjeg",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/crna-hronika/automobil-se-zabio-u-mesaru-buca-potok/667160",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048810+00:00"
+  },
+  {
+    "naslov": "Petero djece operisano nakon povreda petardama u Srbiji: Svako je ostalo bez dijela prsta",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/regija/operacije-djece-povrede-petardama-srbija/667159",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048818+00:00"
+  },
+  {
+    "naslov": "Nova godina u Tirani obilježena ponovnim sukobima demonstranata i policije",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/svijet/nova-godina-u-tirani-sukobi-demonstranata-i-policije/667158",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048825+00:00"
+  },
+  {
+    "naslov": "Već prvog dana nove godine jedan bh. grad zbog kvara u potpunosti ostao bez vode",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/brcko-bez-vode-kvar-na-postrojenju/667157",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048832+00:00"
+  },
+  {
+    "naslov": "Ima 106 godina, osmero djece i 104 potomka: Upoznajte baku Janju iz Hercegovine",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/magazin/zanimljivosti/106-godina-baka-janju-iz-hercegovine/667156",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048840+00:00"
+  },
+  {
+    "naslov": "Od danas lakše zapošljavanje stranaca: Na listi 91 zanimanje, evo koji radnici najviše nedostaju",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/od-danas-lakse-zaposljavanje-stranaca-91-zanimanje-nedostaje/667155",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048847+00:00"
+  },
+  {
+    "naslov": "Užas u susjedstvu: Petorka optužena za spolno zlostavljanje i iskorištavanje djece",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/regija/uzas-u-susjedstvu-optuznica-za-spolno-zlostavljanje-djece/667154",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048854+00:00"
+  },
+  {
+    "naslov": "Pucnjava u Zvorniku nakon prijave porodičnog nasilja: Tri osobe uhapšene",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/crna-hronika/pucnjava-u-zvorniku-uhapsene-tri-osobe/667153",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048860+00:00"
+  },
+  {
+    "naslov": "Upozorenje za Srebreničane da zaštite imovinu: Stižu obilne padavine, moguće su i bujične poplave",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/obilne-padavine-civilna-zastita-upozorava-na-bujicne-poplave/667152",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048868+00:00"
+  },
+  {
+    "naslov": "Nesreća u novogodišnjoj noći: Automobil sletio s ceste, ima povrijeđenih",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/crna-hronika/nesreca-u-novogodisnjoj-noci-automobil-sletio-s-ceste/667151",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048874+00:00"
+  },
+  {
+    "naslov": "Priča o prvoj bosanskoj kraljici: Bugarska princeza čija je sudbina zauvijek povezana s Bosnom",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/metromahala/teme/prva-bosanska-kraljica-doroteja-vidinska/667150",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048881+00:00"
+  },
+  {
+    "naslov": "Ne preskačite ovaj korak prije kuhanja sarme: Sprječava lijepljenje za dno šerpe",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/magazin/recepti/koristite-kiseli-kupus-za-sarmu-bez-lijepljenja/667149",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048888+00:00"
+  },
+  {
+    "naslov": "Tragedija koja je potresla Mađarsku: Roditelji tvrde da je ubistvo djevojčice moglo biti spriječeno",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/vijesti/svijet/tragedija-u-madarskoj-ubistvo-djevojcice-barbare/667148",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048896+00:00"
+  },
+  {
+    "naslov": "Iz Toronta se preselio u Sarajevo i pokrenuo biznis: Benjamin danas gradi karijeru u BiH",
+    "opis": "",
+    "link": "https://radiosarajevo.ba/metromahala/teme/benjamin-iz-toronta-u-sarajevu-pokrenuo-biznis/667147",
+    "izvor": "Radio Sarajevo",
+    "kategorija": "BiH",
+    "datum": "2027-01-01T14:51:23.048903+00:00"
+  },
+  {
     "naslov": "Sarajevo uz pjesmu ušlo u 2027. godinu: Nastupili Bombaj štampa, Helem Nejse, Samir Kadirić i Zabranjeno pušenje",
     "opis": "Sarajevo je Novu 2027. godinu dočekalo na parkingu kod Sarajevo City Centra, uz koncert četiri benda i vatromet u ponoć. Slavlje nije prekinula ni kiša, a među Sarajlijama je bilo i mnogo turista, od Turske i Njemačke do Engleske i Italije.",
     "link": "https://www.klix.ba/magazin/muzika/sarajevo-uz-pjesmu-uslo-u-2027-godinu-nastupili-bombaj-stampa-helem-nejse-samir-kadiric-i-zabranjeno-pusenje/261231199",
@@ -158,325 +478,5 @@
     "izvor": "Klix.ba",
     "kategorija": "BiH",
     "datum": "2027-01-01T05:59:03.222171+00:00"
-  },
-  {
-    "naslov": "Edin Džeko uz najmilije dočekao 2027. godinu: \"Od naše porodice vašoj\"",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/sport/nogomet/edin-dzeko-docek-2027-godine-porodicna-fotografija/667104",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828305+00:00"
-  },
-  {
-    "naslov": "Mostarci pjevali sa Željkom Samardžićem: Ni kiša nije pokvarila novogodišnji doček",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/mostarci-pjevaju-sa-zeljkom-samardzicem-docek-nove-godine/667103",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828322+00:00"
-  },
-  {
-    "naslov": "Zenica slavila uz Harija Mata Harija: Vatromet obasjao grad u novogodišnjoj noći",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/zenica-novogodisnji-docek-hari-mata-hari/667102",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828329+00:00"
-  },
-  {
-    "naslov": "Kiša nije pokvarila spektakl: Bihać dočekao Novu godinu uz Dubiozu Kolektiv",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/bihac-docek-nove-godine-dubioza-kolektiv/667101",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828335+00:00"
-  },
-  {
-    "naslov": "Zabranjeno pušenje nastavilo novogodišnji dernek: Hitovi se nizali i nakon ponoći",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/lokalne-teme/zabranjeno-pusenje-nastavilo-novogodisnji-dernek-u-sarajevu/667100",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828341+00:00"
-  },
-  {
-    "naslov": "Spektakl na Trgu slobode: Severina uvela Tuzlu u 2027. godinu, prizori su impresivni",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/severina-uzela-tuzlu-u-2027-godinu-spektakl-na-trgu-slobode/667099",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828348+00:00"
-  },
-  {
-    "naslov": "Pogledajte kako je Sarajevo dočekalo 2027. godinu: Vatromet, emocije i hitovi Zabranjenog pušenja",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/lokalne-teme/sarajevo-docekalo-2027-godinu-vatromet-i-zabranjeno-pusenje/667098",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828355+00:00"
-  },
-  {
-    "naslov": "Radiosarajevo.ba svim čitateljima želi sretnu, zdravu i uspješnu Novu 2027. godinu!",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/metromahala/teme/sretna-nova-2027-godina-portal-radiosarajevo/667037",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828361+00:00"
-  },
-  {
-    "naslov": "Sarajevo zasjalo u ponoć: Uz vatromet i hitove Zabranjenog pušenja dočekana Nova godina",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/lokalne-teme/marijin-dvor-u-znaku-spektakla-sarajlije-pjevaju-uz-zabranjeno-pusenje/667036",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828367+00:00"
-  },
-  {
-    "naslov": "Pjesma dana: Crvena jabuka i \"Sjeti li te miris zime, očajan bez snijega januar...\"",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/radio/aktuelno/pjesma-dana-crvena-jabuka-sjeti-li-te-miris-zime/667074",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828375+00:00"
-  },
-  {
-    "naslov": "Možete li pronaći svih 10 životinja? Zagonetka s Instagrama namučila je korisnike",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/magazin/zanimljivosti/mozete-li-pronaci-svih-10-zivotinja-zagonetka/667073",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828381+00:00"
-  },
-  {
-    "naslov": "Sjajna atmosfera na novogodišnjem dočeku u Zenici: Brojni građani pjevaju s Harijem Mata Harijem",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/novogodisnji-docek-u-zenici-hari-mata-hari/667097",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828387+00:00"
-  },
-  {
-    "naslov": "Šta je 2026. naučila svaki horoskopski znak: Neke lekcije bile su bolne, druge oslobađajuće",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/magazin/zanimljivosti/sta-je-2026-naucila-svi-horoskopski-znakovi/667065",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828393+00:00"
-  },
-  {
-    "naslov": "Lejla i Tarik Filipović slave 19 godina ljubavi: \"Slučajno te sretoh, a namjerno zavoljeh\"",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/magazin/showbiz/lejla-i-tarik-filipovic-19-godina-ljubavi/667095",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828401+00:00"
-  },
-  {
-    "naslov": "Severina počela nastup pred prepunim Trgom slobode: Hiljade ljudi pjeva uglas",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/bosna-i-hercegovina/severina-nastup-na-trgu-slobode-tuzla-2027/667094",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828406+00:00"
-  },
-  {
-    "naslov": "Samir Kadirić i HB bend nastavili novogodišnje slavlje uz hitove Halida Bešlića",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/lokalne-teme/samir-kadiric-i-hb-bend-nastavili-novogodisnje-slavlje/667093",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828412+00:00"
-  },
-  {
-    "naslov": "Automobil sletio u provaliju kod Mostara, na terenu policija i vatrogasci",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/crna-hronika/automobil-sletio-u-provaliju-kod-mostara/667092",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828418+00:00"
-  },
-  {
-    "naslov": "Trump potvrdio: Izrael upozorio na mogućnost napada kubanskih dronova na njegovo imanje na Floridi",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/svijet/trump-izrael-upozorio-kubanski-dronovi-napad-florida/667090",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828424+00:00"
-  },
-  {
-    "naslov": "Od Zagreba do Dubrovnika: Pogledajte kako Hrvatska ulazi u 2027. godinu",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/regija/od-zagreba-do-dubrovnika-docek-nove-2027-godine/667091",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828429+00:00"
-  },
-  {
-    "naslov": "Požar u Željuši kod Mostara: Gorjela kuća uz magistralni put M-17, vatrogasci na terenu",
-    "opis": "",
-    "link": "https://radiosarajevo.ba/vijesti/crna-hronika/pozar-u-zeljusi-kod-mostara-gorjela-kuca-uz-m-17/667089",
-    "izvor": "Radio Sarajevo",
-    "kategorija": "BiH",
-    "datum": "2027-01-01T05:59:03.828436+00:00"
-  },
-  {
-    "naslov": "Članovi \"Spectruma\" tradicionalnim ronjenjem u Uni ispratili 2026. godinu",
-    "opis": "Članovi Kluba ekstremnih sportova Spectrum iz Bihaća tradicionalnim ronjenjem u hladnoj rijeci Uni ispratili su posljednji dan 2026. godine.",
-    "link": "https://www.klix.ba/sport/ostali-sportovi/clanovi-spectruma-tradicionalnim-ronjenjem-u-uni-ispratili-2026-godinu/261231235",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985081+00:00"
-  },
-  {
-    "naslov": "\"Titanic\" nakon gotovo 29 godina ispao iz 10 najunosnijih filmova u Sjevernoj Americi",
-    "opis": "\"Avengers: Doomsday\" zaradio je 681,5 miliona dolara u SAD-u i Kanadi i pretekao \"Titanic\", koji je na 674,5 miliona. Klasik Jamesa Camerona na svjetskoj listi i dalje drži peto mjesto.",
-    "link": "https://www.klix.ba/magazin/film-tv/titanic-nakon-gotovo-29-godina-ispao-iz-10-najunosnijih-filmova-u-sjevernoj-americi/261231231",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985116+00:00"
-  },
-  {
-    "naslov": "Ukrajinski šef diplomatije upozorava: Rusija priprema napad s najmanje 70 balističkih raketa",
-    "opis": "Ukrajinski ministar vanjskih poslova Andrij Sibiha upozorio je u intervjuu za agenciju Anadolu da Rusija priprema novi veliki napad na ukrajinske gradove i ključnu infrastrukturu. Tursku je naveo kao jedno od najpoželjnijih mjesta za pregovore s Moskvom.",
-    "link": "https://www.klix.ba/vijesti/svijet/ukrajinski-sef-diplomatije-upozorava-rusija-priprema-napad-s-najmanje-70-balistickih-raketa/261231242",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985131+00:00"
-  },
-  {
-    "naslov": "Husein-ef. Kavazović dobitnik priznanja za doprinos izučavanju Kur'ana",
-    "opis": "Reisu-l-ulema Islamske zajednice u BiH u mandatu od 2012. do 2026. godine Husein-ef. Kavazović dobitnik je priznanja Medžlisa IZ Tuzla za 2026. godinu.",
-    "link": "https://www.klix.ba/vijesti/bih/husein-ef-kavazovic-dobitnik-priznanja-za-doprinos-izucavanju-kurana/261231275",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985141+00:00"
-  },
-  {
-    "naslov": "Ambasadorica Italije Sarah Eti Castellani čestitala Novu godinu građanima BiH: Vaša bliskost i podrška mnogo nam znače",
-    "opis": "Ambasadorica Italije u Bosni i Hercegovini Sarah Eti Castellani osvrnula se na aktivnosti Ambasade Italije u 2026. godini te je građanima čestitala Novu godinu.",
-    "link": "https://www.klix.ba/vijesti/bih/ambasadorica-italije-sarah-eti-castellani-cestitala-novu-godinu-gradanima-bih-vasa-bliskost-i-podrska-mnogo-nam-znace/261231285",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985154+00:00"
-  },
-  {
-    "naslov": "Trump potvrdio da je upozoren od izraelskih službi na mogući napad s Kube na Mar-a-Lago",
-    "opis": "Donald Trump potvrdio je za NBC News da je upoznat s izraelskim obavještajnim podacima prema kojima bi dronovi s Kube mogli gađati njegovo imanje Mar-a-Lago na Floridi. Opasnost je umanjio, uz poruku da SAD ima odličnu odbranu.",
-    "link": "https://www.klix.ba/vijesti/svijet/trump-potvrdio-da-je-upozoren-od-izraelskih-sluzbi-na-moguci-napad-s-kube-na-mar-a-lago/261231282",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985166+00:00"
-  },
-  {
-    "naslov": "Kako spriječiti da se led u čašama brzo topi: Nekoliko trikova pomoći će da piće duže ostane rashlađeno",
-    "opis": "Tokom prazničnih druženja, kada se piće često poslužuje s ledom, mnogima smeta što se kockice brzo otope i razvodne napitak. Iako se to ne može u potpunosti spriječiti, nekoliko jednostavnih trikova može usporiti topljenje leda i pomoći da piće duže zadrži željenu temperaturu i okus.",
-    "link": "https://www.klix.ba/lifestyle/gastro/kako-sprijeciti-da-se-led-u-casama-brzo-topi-nekoliko-trikova-pomoci-ce-da-pice-duze-ostane-rashladeno/261231204",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985188+00:00"
-  },
-  {
-    "naslov": "Wembanyama s 31 poenom predvodio Spurse do sedme pobjede zaredom",
-    "opis": "Victor Wembanyama ubacio je 31 poen i uhvatio 14 skokova u pobjedi San Antonio Spursa na gostovanju kod Charlotte Hornetsa 115:93, u prvoj utakmici novogodišnjeg programa NBA lige.",
-    "link": "https://www.klix.ba/sport/kosarka/wembanyama-s-31-poenom-predvodio-spurse-do-sedme-pobjede-zaredom/261231284",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985198+00:00"
-  },
-  {
-    "naslov": "Oštra poruka iz KK Bosna: \"Vrijeđanje i psovanje nije navijanje, od danas blokiramo\"",
-    "opis": "Košarkaški klub Bosna objavio je da će s njegovih zvaničnih profila na društvenim mrežama od danas biti uklanjani uvredljivi komentari i psovke, a njihovi autori blokirani.",
-    "link": "https://www.klix.ba/sport/kosarka/ostra-poruka-iz-kk-bosna-vrijedanje-i-psovanje-nije-navijanje-od-danas-blokiramo/261231283",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985208+00:00"
-  },
-  {
-    "naslov": "Više od 100 policajaca osigurava novogodišnju noć u Mostaru",
-    "opis": "Na području Hercegovačko-neretvanskog kantona, uključujući Mostar gdje se održava centralni doček Nove godine, zasad nisu zabilježeni značajniji sigurnosni incidenti.",
-    "link": "https://www.klix.ba/vijesti/bih/vise-od-100-policajaca-osigurava-novogodisnju-noc-u-mostaru/261231277",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985218+00:00"
-  },
-  {
-    "naslov": "Zbog jakog vjetra otkazan doček Nove godine u Sanskom Mostu",
-    "opis": "Večerašnji doček Nove godine na Trgu oslobodilaca u Sanskom Mostu otkazan je zbog jakih udara vjetra i najavljenog pogoršanja vremena, saopćeno je iz Turističke zajednice Općine Sanski Most.",
-    "link": "https://www.klix.ba/vijesti/bih/zbog-jakog-vjetra-otkazan-docek-nove-godine-u-sanskom-mostu/261231280",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985229+00:00"
-  },
-  {
-    "naslov": "Izraelsko ministarstvo odbrane tvrdi da je unaprijedilo Željeznu kupolu kako bi presretala i dronove",
-    "opis": "Izraelsko Ministarstvo odbrane saopćilo je u četvrtak da je unaprijeđeni sistem protuzračne odbrane Iron Dome uspješno završio testiranje protiv dronova, krstarećih raketa i raketa, u kojem su primijenjena iskustva iz rata.",
-    "link": "https://www.klix.ba/vijesti/svijet/izraelsko-ministarstvo-odbrane-tvrdi-da-je-unaprijedilo-zeljeznu-kupolu-kako-bi-presretala-i-dronove/261231254",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985241+00:00"
-  },
-  {
-    "naslov": "Bomba iz Njemačke: Bayern bi mogao dovesti Demirovića na posudbu",
-    "opis": "Nekadašnji tehnički direktor Bayerna Michael Reschke smatra da bi Ermedin Demirović mogao biti prihvatljivo rješenje za napad minhenskog kluba. Posudbu na šest mjeseci predložio je reporter Skyja Uli Köhler.",
-    "link": "https://www.klix.ba/sport/nogomet/bomba-iz-njemacke-bayern-bi-mogao-dovesti-demirovica-na-posudbu/261231264",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985252+00:00"
-  },
-  {
-    "naslov": "Praznična magija u Narodnom pozorištu: Sarajevska filharmonija uz valcere i polke ispratila 2026. godinu",
-    "opis": "U prepunom Narodnom pozorištu Sarajevo održan je tradicionalni Novogodišnji koncert Sarajevske filharmonije, kojim je publika uz muziku i svečanu atmosferu ispratila posljednju večer 2026. godine.",
-    "link": "https://www.klix.ba/magazin/muzika/praznicna-magija-u-narodnom-pozoristu-sarajevska-filharmonija-uz-valcere-i-polke-ispratila-2026-godinu/261231218",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985263+00:00"
-  },
-  {
-    "naslov": "Ukrajinski atletičar Viktor Soljanov (29) poginuo na frontu u ratu s Rusijom",
-    "opis": "Ukrajinski atletičar Viktor Soljanov poginuo je na frontu u ratu s Rusijom. Imao je 29 godina, a smrt jednog od najboljih ukrajinskih trkača s preponama potvrdio je Atletski savez Ukrajine.",
-    "link": "https://www.klix.ba/sport/atletika/ukrajinski-atleticar-viktor-soljanov-29-poginuo-na-frontu-u-ratu-s-rusijom/261231276",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985273+00:00"
-  },
-  {
-    "naslov": "Javni doček Nove godine u Sarajevu: Helem Nejse izašli na pozornicu i svojim hitovima rasplesali publiku",
-    "opis": "Javni doček Nove 2027. godine u Sarajevu organizovan je na parkingu ispred Sarajevo City Centra. Kako je ranije najavljeno, nastupaju Bombaj štampa, Zabranjeno pušenje, Helem nejse te Samir Kadirić i HB Bend. Čitatelji tekstualni prenos mogu pratiti na portalu Klix.ba.",
-    "link": "https://www.klix.ba/magazin/muzika/javni-docek-nove-godine-u-sarajevu-helem-nejse-izasli-na-pozornicu-i-svojim-hitovima-rasplesali-publiku/261231199",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985287+00:00"
-  },
-  {
-    "naslov": "Historijski dogovor: Lakersi prodani za 12,5 milijardi dolara",
-    "opis": "Los Angeles Lakersi prodani su za 12,5 milijardi dolara, oko 11,7 milijardi eura, i nijedan sportski klub dosad nije plaćen više. Josh Kushner i Bob Iger potpisali su konačni ugovor s Markom Walterom, objavio je ESPN, a prodaju još treba odobriti NBA liga.",
-    "link": "https://www.klix.ba/sport/kosarka/historijski-dogovor-lakersi-prodani-za-125-milijardi-dolara/261231274",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985299+00:00"
-  },
-  {
-    "naslov": "Benjamina Karić obišla dežurne službe tokom novogodišnje noći, uputila im riječi zahvalnosti",
-    "opis": "U posljednjim satima 2026. godine, načelnica Općine Novo Sarajevo Benjamina Karić obišla je dežurne službe koje i tokom novogodišnje noći brinu o sigurnosti, zdravlju i zaštiti građana i gostiju.",
-    "link": "https://www.klix.ba/vijesti/bih/benjamina-karic-obisla-dezurne-sluzbe-tokom-novogodisnje-noci-uputila-im-rijeci-zahvalnosti/261231272",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985314+00:00"
-  },
-  {
-    "naslov": "Ruskinja s bebom u Sarajevu naišla na korteo Hordi zla, strah je veoma brzo zamijenilo oduševljenje",
-    "opis": "Olga, Ruskinja s adresom u Beogradu, pila je kafu u centru Sarajeva kada su ulicu preplavile Horde zla, koje su u korteu krenule na gradski derbi protiv Željezničara. Snimak je objavila na Instagramu, na profilu ollga_stu.",
-    "link": "https://www.klix.ba/sport/nogomet/ruskinja-s-bebom-u-sarajevu-naisla-na-korteo-hordi-zla-strah-je-veoma-brzo-zamijenilo-odusevljenje/261231270",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985327+00:00"
-  },
-  {
-    "naslov": "Lider arapske stranke Mansour Abbas tvrdi da je Hamas teroristička grupa koju treba razoružati",
-    "opis": "Lider arapske stranke Ra'am u Izraelu Mansour Abbas rekao je u intervjuu za italijanski list La Stampa da je Hamas teroristička organizacija i da ga treba razoružati. Glasovi njegove stranke bili su presudni za formiranje vlade Gadija Eisenkota.",
-    "link": "https://www.klix.ba/vijesti/svijet/lider-arapske-stranke-mansour-abbas-tvrdi-da-je-hamas-teroristicka-grupa-koju-treba-razoruzati/261231222",
-    "izvor": "Klix.ba",
-    "kategorija": "BiH",
-    "datum": "2026-12-31T21:15:16.985344+00:00"
   }
 ]
